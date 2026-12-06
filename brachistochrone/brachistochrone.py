@@ -84,7 +84,7 @@ curves["Çember yayı"] = (r + r * np.cos(phi), r * np.sin(phi))
 yy = Y_B * s
 curves["Parabol"] = (X_B * (yy / Y_B) ** 2, yy)
 
-curves["Sikloid (analitik)"] = (x_cyc, y_cyc)
+curves["Sikloit (analitik)"] = (x_cyc, y_cyc)
 
 times = {k: travel_time(*v) for k, v in curves.items()}
 T_line_exact = np.hypot(X_B, Y_B) * np.sqrt(2.0 / (G * Y_B))
@@ -136,51 +136,68 @@ print("  N    T_N [s]     hata[%]   max|y-y_sik| [m]  iter  süre[s]")
 for N, T_n, rel, err, nit, cpu, *_ in results:
     print(f"  {N:<4d} {T_n:.6f}  {rel:8.4f}   {err:.5f}          {nit:<5d} {cpu:.3f}")
 
+# ---------------------------------------------------------------------------
+# Şekiller (Times New Roman uyumlu yazı tipi, Türkçe ondalık virgül)
+# ---------------------------------------------------------------------------
+from matplotlib.ticker import FuncFormatter
+
+plt.rcParams.update({
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "Liberation Serif", "DejaVu Serif"],
+    "mathtext.fontset": "stix",
+    "font.size": 11,
+})
+virgul = FuncFormatter(lambda v, _: f"{v:g}".replace(".", ","))
+tr = lambda v, d=3: f"{v:.{d}f}".replace(".", ",")
+
 # Şekil 1: eğri karşılaştırması
-plt.rcParams.update({"font.size": 11})
-fig, ax = plt.subplots(figsize=(8, 4.6))
-styles = {"Doğru parça": ("#9a9a9a", "--"), "Çember yayı": ("#6b6b6b", "-."),
-          "Parabol": ("#3d3d3d", ":"), "Sikloid (analitik)": ("#1f5fbf", "-")}
+fig, ax = plt.subplots(figsize=(6.3, 3.4))
+styles = {"Doğru parça": ("#8c8c8c", "--"), "Çember yayı": ("#5a5a5a", "-."),
+          "Parabol": ("#2e2e2e", ":"), "Sikloit (analitik)": ("#1f5fbf", "-")}
 for k, (xc, yc) in curves.items():
     c, ls = styles[k]
-    ax.plot(xc, yc, ls, color=c, lw=2.4 if "Sikloid" in k else 1.8,
-            label=f"{k}: T = {times[k]:.3f} s")
-ax.plot([0, X_B], [0, Y_B], "ko", ms=6)
-ax.annotate("A (0, 0)", (0, 0), xytext=(0.06, 0.07))
-ax.annotate(f"B ({X_B:g}, {Y_B:g})", (X_B, Y_B), xytext=(X_B + 0.05, Y_B - 0.04))
-ax.set_xlim(-0.1, X_B + 0.4)
+    ax.plot(xc, yc, ls, color=c, lw=2.2 if "Sikloit" in k else 1.6,
+            label=f"{k}: T = {tr(times[k])} s")
+ax.plot([0, X_B], [0, Y_B], "ko", ms=5)
+ax.annotate("A", (0, 0), xytext=(0.06, 0.06))
+ax.annotate("B", (X_B, Y_B), xytext=(X_B + 0.05, Y_B - 0.04))
 ax.invert_yaxis()
 ax.set_aspect("equal")
+ax.set_xlim(-0.1, X_B + 0.25)
 ax.set_xlabel("x [m]")
-ax.set_ylabel("y [m] (aşağı pozitif)")
-ax.set_title("A'dan B'ye iniş süreleri: sikloid en hızlısıdır", pad=12)
+ax.set_ylabel("y [m]")
+ax.xaxis.set_major_formatter(virgul)
+ax.yaxis.set_major_formatter(virgul)
 ax.grid(alpha=0.3)
 ax.legend(loc="upper right", fontsize=9, framealpha=0.95)
 fig.tight_layout()
-fig.savefig("sekil1_egri_karsilastirma.png", dpi=200)
+fig.savefig("sekil1_egri_karsilastirma.png", dpi=300)
 
 # Şekil 2: sayısal çözümün sikloide yakınsaması
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4.2), gridspec_kw={"width_ratios": [1.5, 1]})
-ax1.plot(x_cyc, y_cyc, "-", color="#1f5fbf", lw=2.2, label="Sikloid (analitik)")
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(6.5, 2.9), gridspec_kw={"width_ratios": [1.55, 1]})
+ax1.plot(x_cyc, y_cyc, "-", color="#1f5fbf", lw=2.0, label="Sikloit (analitik)")
+renk = {5: "#d95f02", 10: "#7570b3", 40: "#1b9e77"}
 for N, *_rest in results:
-    if N in (5, 10, 40):
-        x_n, y_n = _rest[-2], _rest[-1]
-        ax1.plot(x_n, y_n, "o-", ms=3.5, lw=1, alpha=0.85, label=f"Sayısal, N = {N}")
+    if N in renk:
+        ax1.plot(_rest[-2], _rest[-1], "o-", ms=3, lw=0.9, color=renk[N], label=f"Sayısal, N = {N}")
 ax1.invert_yaxis()
 ax1.set_aspect("equal")
 ax1.set_xlabel("x [m]")
 ax1.set_ylabel("y [m]")
-ax1.set_title("Ayrık optimum eğri sikloide yaklaşır")
+ax1.xaxis.set_major_formatter(virgul)
+ax1.yaxis.set_major_formatter(virgul)
 ax1.grid(alpha=0.3)
-ax1.legend(fontsize=9)
+ax1.legend(fontsize=8)
+ax1.set_title("(a)", fontsize=10)
 
 Ns = [r_[0] for r_ in results]
 errs = [r_[2] for r_ in results]
-ax2.loglog(Ns, errs, "o-", color="#1f5fbf")
+ax2.loglog(Ns, errs, "o-", color="#1f5fbf", ms=4)
 ax2.set_xlabel("Parça sayısı N")
-ax2.set_ylabel("Süre hatası (T_N − T*) / T*  [%]")
-ax2.set_title("Yakınsama")
+ax2.set_ylabel("Süre hatası [%]")
+ax2.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
 ax2.grid(alpha=0.3, which="both")
+ax2.set_title("(b)", fontsize=10)
 fig.tight_layout()
-fig.savefig("sekil2_sayisal_yakinsama.png", dpi=200)
+fig.savefig("sekil2_sayisal_yakinsama.png", dpi=300)
 print("\nŞekiller kaydedildi.")
