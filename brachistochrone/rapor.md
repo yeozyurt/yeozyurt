@@ -154,33 +154,33 @@ Bu çalışmada brakistokron probleminin çözümünün sikloit olduğu üç ba�
 
 [3]	C. Huygens, *Horologium Oscillatorium*. Paris: F. Muguet, 1673.
 
-[4]	J. Bernoulli, "Problema novum ad cujus solutionem Mathematici invitantur," *Acta Eruditorum*, s. 269, Haziran 1696.
+[4]	J. Bernoulli, "Problema novum ad cujus solutionem Mathematici invitantur," *Acta Eruditorum*, c. 15, s. 269, Haziran 1696.
 
-[5]	J. J. O'Connor ve E. F. Robertson, "The brachistochrone problem," *MacTutor History of Mathematics Archive*, University of St Andrews, 2002. Erişim adresi: https://mathshistory.st-andrews.ac.uk/HistTopics/Brachistochrone/
+[5]	J. J. O'Connor ve E. F. Robertson, "The brachistochrone problem," *MacTutor History of Mathematics Archive*, University of St Andrews. Erişim adresi: https://mathshistory.st-andrews.ac.uk/HistTopics/Brachistochrone/ (Erişim tarihi: 6 Aralık 2026).
 
-[6]	H. H. Goldstine, *A History of the Calculus of Variations from the 17th through the 19th Century*. New York: Springer, 1980.
+[6]	H. H. Goldstine, *A History of the Calculus of Variations from the 17th through the 19th Century* (Studies in the History of Mathematics and Physical Sciences, c. 5). New York: Springer, 1980, doi: 10.1007/978-1-4613-8106-8.
 
-[7]	I. M. Gelfand ve S. V. Fomin, *Calculus of Variations*. Englewood Cliffs, NJ: Prentice-Hall, 1963.
+[7]	I. M. Gelfand ve S. V. Fomin, *Calculus of Variations*, R. A. Silverman, Çev. Englewood Cliffs, NJ: Prentice-Hall, 1963.
 
-[8]	H. J. Sussmann ve J. C. Willems, "300 years of optimal control: From the brachystochrone to the maximum principle," *IEEE Control Systems Magazine*, c. 17, sy. 3, s. 32–44, 1997.
+[8]	H. J. Sussmann ve J. C. Willems, "300 years of optimal control: From the brachystochrone to the maximum principle," *IEEE Control Systems Magazine*, c. 17, sy. 3, s. 32–44, Haziran 1997, doi: 10.1109/37.588098.
 
-[9]	L. S. Pontryagin, V. G. Boltyanskii, R. V. Gamkrelidze ve E. F. Mishchenko, *The Mathematical Theory of Optimal Processes*. New York: Interscience, 1962.
+[9]	L. S. Pontryagin, V. G. Boltyanskii, R. V. Gamkrelidze ve E. F. Mishchenko, *The Mathematical Theory of Optimal Processes*, K. N. Trirogoff, Çev., L. W. Neustadt, Ed. New York: Interscience, 1962.
 
 [10]	D. E. Kirk, *Optimal Control Theory: An Introduction*. Englewood Cliffs, NJ: Prentice-Hall, 1970.
 
-[11]	A. E. Bryson ve Y.-C. Ho, *Applied Optimal Control*. Washington, DC: Hemisphere, 1975.
+[11]	A. E. Bryson ve Y.-C. Ho, *Applied Optimal Control: Optimization, Estimation, and Control*, gözden geçirilmiş bs. Washington, DC: Hemisphere, 1975.
 
 [12]	J. T. Betts, *Practical Methods for Optimal Control and Estimation Using Nonlinear Programming*, 2. bs. Philadelphia: SIAM, 2010.
 
-[13]	N. Ashby, W. E. Brittin, W. F. Love ve W. Wyss, "Brachistochrone with Coulomb friction," *American Journal of Physics*, c. 43, sy. 10, s. 902–906, 1975.
+[13]	N. Ashby, W. E. Brittin, W. F. Love ve W. Wyss, "Brachistochrone with Coulomb friction," *American Journal of Physics*, c. 43, sy. 10, s. 902–906, 1975, doi: 10.1119/1.9976.
 
-[14]	S. C. Lipp, "Brachistochrone with Coulomb friction," *SIAM Journal on Control and Optimization*, c. 35, sy. 2, s. 562–584, 1997.
+[14]	S. C. Lipp, "Brachistochrone with Coulomb friction," *SIAM Journal on Control and Optimization*, c. 35, sy. 2, s. 562–584, 1997, doi: 10.1137/S0363012995287957.
 
-[15]	J. C. Hayen, "Brachistochrone with Coulomb friction," *International Journal of Non-Linear Mechanics*, c. 40, s. 1057–1075, 2005.
+[15]	J. C. Hayen, "Brachistochrone with Coulomb friction," *International Journal of Non-Linear Mechanics*, c. 40, sy. 8, s. 1057–1075, 2005, doi: 10.1016/j.ijnonlinmec.2005.02.004.
 
-[16]	G. Venezian, "Terrestrial brachistochrone," *American Journal of Physics*, c. 34, sy. 8, s. 701, 1966.
+[16]	G. Venezian, "Terrestrial brachistochrone," *American Journal of Physics*, c. 34, sy. 8, s. 701, Ağustos 1966, doi: 10.1119/1.1973207.
 
-[17]	S. Mertens ve S. Mingramm, "Brachistochrones with loose ends," *European Journal of Physics*, c. 29, s. 1191–1199, 2008.
+[17]	S. Mertens ve S. Mingramm, "Brachistochrones with loose ends," *European Journal of Physics*, c. 29, sy. 6, s. 1191–1199, 2008, doi: 10.1088/0143-0807/29/6/008.
 
 [18]	J. Babb ve J. Currie, "The brachistochrone problem: Mathematics for a broad audience via a large context problem," *The Mathematics Enthusiast*, c. 5, sy. 2–3, s. 169–184, 2008.
 :::
