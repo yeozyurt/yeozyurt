@@ -1,0 +1,152 @@
+{
+  "skills": {
+    "accessibility": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "c668809f5df57feb87cc06f1bc37fb340d1d92e26bacb6edbeab9258d22e76a5",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "add-seed-skills": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "174a9d48d7d3601b1537c9cfe16e9d8b795d16f5d29caecf25bea6e33f68b521",
+      "skillPath": ".claude/skills/add-seed-skills/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "api-testing-rest": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "a7091b8cf5b9adecc4a1b24d7b0ed858c469f40b3bb0a96e81ddf48da401cf88",
+      "skillPath": "packs/qa-essentials/skills/api-testing-rest/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "best-practices": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "071ad7608cf92ad980330a6b1646f6bc568f5651d615e4c4a9fde225ceb9360c",
+      "skillPath": "skills/best-practices/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "claude-code-qa": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "863f6cfd49322a7bbf2a8708e59079b41a27a536bbceb42916be59049498cb17",
+      "skillPath": "packs/qa-essentials/skills/claude-code-qa/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "core-web-vitals": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "de50c203aa9dafa8dee9dd8c06782e3fc610704b83c1c408e4c5ee2337c4cd2a",
+      "skillPath": "skills/core-web-vitals/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "cypress-e2e": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "7b8bf8a5fd32763cef93620dba4f4d14c2ec3f1cbce64d6d739151251d6eb9c6",
+      "skillPath": "packs/qa-essentials/skills/cypress-e2e/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "e2e-testing-claude-code": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "f34ee8bb085f49d03d73ef73d421abf583ffbd08a1e292bc82b6eab64e0b0b8a",
+      "skillPath": "packs/qa-essentials/skills/e2e-testing-claude-code/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "jest-unit": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "259e05a3b04b334ba4db4a729ecb163cb55ac0b511367b292d573b7962c4705a",
+      "skillPath": "packs/qa-essentials/skills/jest-unit/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "k6-performance": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "388aef9199ee9983a31819042b214b733049c024305fdf6d0ebe4c35bed42420",
+      "skillPath": "packs/qa-essentials/skills/k6-performance/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "performance": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "06902ebc4a8b91bfb8d1a99a03f186f0535b03d1a776ef751206104ef9b86c4c",
+      "skillPath": "skills/performance/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "playwright-api": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "4b0b5b38089a793820e446ad8f0db0686e1df5e1e1280a1c599f00b569bb036d",
+      "skillPath": "packs/qa-essentials/skills/playwright-api/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "playwright-e2e": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "b3a94480a1cb00cf58aed21901392d84320f78df8b3955a87a5762bf16073557",
+      "skillPath": "packs/qa-essentials/skills/playwright-e2e/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "publish-seo-batch": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "940606b88e5543602b87101cb7125bb0ee278e9ad5c05f5d5d32cb4a9a1f8895",
+      "skillPath": ".claude/skills/publish-seo-batch/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "pytest-patterns": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "0919fe91052f46bd3d80efdd1bef4991e622cec886371d25ec2f804c575a7623",
+      "skillPath": "packs/qa-essentials/skills/pytest-patterns/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "qa-agent-claude": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "6297f8712c32d9c26efcb70179c7bef9335fee9d31e1b025ac3dd77d1d8a612a",
+      "skillPath": "packs/qa-essentials/skills/qa-agent-claude/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "seo": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "fa30e94756c5c40663f4527e8220a985393abbe3a6256e43d02589948027467e",
+      "skillPath": "skills/seo/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "ship-prod": {
+      "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+      "computedHash": "3d42c4b4476a71dec2dd5beefe5c69e96a08fdf4d487975176ebaadfb7f2d1f0",
+      "skillPath": ".claude/skills/ship-prod/SKILL.md",
+      "source": "PramodDutta/qaskills",
+      "sourceType": "github"
+    },
+    "ux-audit": {
+      "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23",
+      "computedHash": "d18def8193c5c9b131bf36970382433a33f40f03773db7546072550929d34e7e",
+      "skillPath": "plugins/dev-tools/skills/ux-audit/SKILL.md",
+      "source": "jezweb/claude-skills",
+      "sourceType": "github"
+    },
+    "wcag-audit-patterns": {
+      "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+      "computedHash": "4a1435d5b31e5f4ef3912ccf694f724698ed946fa642fe7d564691a1fdc7dd97",
+      "skillPath": "plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "web-quality-audit": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "fed16ecc3591b557381b15f4c1659b5536f064cecea851799c2dad4668b325b4",
+      "skillPath": "skills/web-quality-audit/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
