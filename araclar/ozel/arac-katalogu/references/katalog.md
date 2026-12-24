@@ -1,0 +1,112 @@
+# Katalog
+
+Kaynak: dorukyalcinsoy.com/blog, 24 Aralık 2026. Biçim: yazı | bağlantı | geçen GitHub depoları
+
+- 10 Ücretsiz Claude Skill'i: Kurulum ve İlk Komutlar | https://dorukyalcinsoy.com/blog/10-claude-skill/ | anthropics/skills, coreyhaines31/marketingskills, ayghri/i-have-adhd, anthropics/claude-plugins-official, obsidianmd/obsidian-skills, othmanadi/planning-with-files, thedotmack/claude-mem, nidhinjs/prompt-master, heydamir/unslop, latent-spaces/brag, knowifylab/understand-anything
+- 25 Ücretsiz Claude Code Eklentisi ve Kurulum Komutları | https://dorukyalcinsoy.com/blog/25-claude-code-eklentisi/ | anthropics/skills, dietrichgebert/ponytail, juliusbrussee/caveman, nextlevelbuilder/ui-ux-pro-max-skill, blader/humanizer, othmanadi/planning-with-files, egonex-ai/understand-anything, google/elephant-goldfish-model, jarrodwatts/claude-hud, openai/codex-plugin-cc
+- AI Video Factory: Claude ile konudan animasyonlu video | https://dorukyalcinsoy.com/blog/ai-video-factory/ | ersinkoc/ai-video-factory
+- Anthropic Rattle nedir? Kodu kanıtla kontrol etmek | https://dorukyalcinsoy.com/blog/anthropic-rattle-programlama-dili/ | anthropics/rattle
+- Anthropic'in 7 Ücretsiz GitHub Reposu | https://dorukyalcinsoy.com/blog/anthropic-ucretsiz-github-repolari/ | anthropics/skills, anthropics/claude-plugins-official, anthropics/claude-code-playground, anthropics/launch-your-agent, anthropics/knowledge-work-plugins, anthropics/claude-quickstarts, anthropics/prompt-eng-interactive-tutorial
+- Antigravity eklentileri: GSD, Ralph Loop ve CodeRabbit | https://dorukyalcinsoy.com/blog/antigravity-eklentileri/ | open-gsd/gsd-core
+- API'si olmayan siteden veri çekme: Reverse API Engineer | https://dorukyalcinsoy.com/blog/api-olmayan-siteden-veri-cekme/ | kalil0321/reverse-api-engineer
+- career-ops: Yapay Zeka ile İş Başvurusu Hazırlama | https://dorukyalcinsoy.com/blog/career-ops-is-basvurusu/ | career-ops-hq/career-ops
+- ChatGPT ve Claude filigranı Türkiye'de açık mı? | https://dorukyalcinsoy.com/blog/chatgpt-claude-filigran-2026/ | guillaumemeyer/watermarks-remover
+- Claude'a Kurabileceğin 30 Şey | https://dorukyalcinsoy.com/blog/claude-30-arac/ | anthropics/skills, graphify-labs/graphify, coreyhaines31/marketingskills, dietrichgebert/ponytail, juliusbrussee/caveman, nextlevelbuilder/ui-ux-pro-max-skill, obra/superpowers, pbakaus/impeccable, heygen-com/hyperframes, ayghri/i-have-adhd, blader/humanizer, thedotmack/claude-mem, egonex-ai/understand-anything, career-ops-hq/career-ops, mattpocock/skills, garrytan/gstack, leonxlnx/taste-skill, cathrynlavery/diagram-design, morluto/rea, mvanhorn/last30days-skill, openmontageinc/openmontage, affaan-m/ecc, multica-ai/andrej-karpathy-skills, bmad-code-org/bmad-method, gsd-build/get-shit-done, tt-a1i/archify, panniantong/agent-reach, headroomlabs-ai/headroom, hugohe3/ppt-master, agentskills/agentskills
+- Claude ile Tek Cümleyle 3D Stüdyo Sahnesi Kurmak | https://dorukyalcinsoy.com/blog/claude-3d-studyo-sahnesi/ | -
+- Claude Ajanlarıyla Hemen Uygulamaya Başlayabileceğin 5 Alan | https://dorukyalcinsoy.com/blog/claude-ajanlarinin-5-gizli-kullanim-alani/ | -
+- Claude ana ekran widget'ı nasıl yapılır? | https://dorukyalcinsoy.com/blog/claude-ana-ekran-widget/ | -
+- Claude ile Sosyal Medya Yönetimi: Blotato Kurulumu | https://dorukyalcinsoy.com/blog/claude-blotato-sosyal-medya/ | blotato/contentskills
+- text-to-cad ile Claude Code'da 3D Baskı Tasarımı | https://dorukyalcinsoy.com/blog/claude-code-3d-baski/ | earthtojake/text-to-cad
+- Claude Code advisor: Opus danışman kurulum rehberi | https://dorukyalcinsoy.com/blog/claude-code-advisor/ | -
+- Claude Code ile animasyon: 14 açık kaynak repo | https://dorukyalcinsoy.com/blog/claude-code-animasyon-repolari/ | remotion-dev/skills, motiondivision/motion, manimcommunity/manim, motion-canvas/motion-canvas, juliangarnier/anime, airbnb/lottie-web, flohoeller/affectui, lume/lume, jonobr1/two.js, konvajs/konva, createjs/tweenjs, jeremyckahn/shifty, franciscop/ola, mattdesl/gifenc
+- Claude Eklentileri: Claude Code İçin 21 Kaynak | https://dorukyalcinsoy.com/blog/claude-code-eklentileri-21-kaynak/ | anthropics/skills, coreyhaines31/marketingskills, juliusbrussee/caveman, obra/superpowers, blader/humanizer, vercel-labs/agent-browser, garrytan/gstack, anthropics/financial-services, agricidaniel/claude-seo, perplexityai/modelcontextprotocol, anthropics/claude-for-legal, yamadashy/repomix, agricidaniel/claude-ads, mikusnuz/meta-mcp, cdatasoftware/instagram-mcp-server-by-cdata, google/mcp, zapier/zapier-mcp, minhlucvan/agent-browser-mcp, slackapi/slack-skills-plugin, makenotion/notion-mcp-server, obra/superpowers-marketplace
+- Claude Code için handoff.md şablonu ve iki prompt | https://dorukyalcinsoy.com/blog/claude-code-handoff-md/ | -
+- Claude Code için 5 eklenti ve kodsuz kurulum | https://dorukyalcinsoy.com/blog/claude-code-icin-5-eklenti/ | pbakaus/impeccable, heygen-com/hyperframes, microsoft/playwright-mcp, mvanhorn/last30days-skill, chaseai-yt/claudex-loop
+- Claude Code'u kıdemli yazılımcı gibi çalıştıran 5 eklenti | https://dorukyalcinsoy.com/blog/claude-code-kidemli-yazilimci-eklentileri/ | graphify-labs/graphify, addyosmani/agent-skills, 21st-dev/magic-mcp, upstash/context7, usestrix/strix
+- Claude Code maliyetini düşüren 3 ücretsiz araç | https://dorukyalcinsoy.com/blog/claude-code-maliyet-dusurme/ | rtk-ai/rtk, microsoft/tokeneconomizer, teamchong/pxpipe
+- Claude Code MCP araçları: Kod bilmeden kurulum | https://dorukyalcinsoy.com/blog/claude-code-mcp-araclari/ | heygen-com/hyperframes, microsoft/playwright-mcp, perplexityai/modelcontextprotocol, chromedevtools/chrome-devtools-mcp, firecrawl/firecrawl-mcp-server
+- Claude Code Modları: Denemen Gereken 9 Mod | https://dorukyalcinsoy.com/blog/claude-code-modlari/ | anthropics/claude-code-playground, johnnyvizz/claude-kit, hellosverre/claude-skins, data-goblin/claude-code-filetree, karanb192/cache-tax, bayramannakov/claude-reflect, zenbu-labs/terminal-browser, karanb192/awesome-claude-code-mods, karanb192/claude-code-mods
+- Claude Code Oyun Stüdyosu: 5 Ücretsiz Araç | https://dorukyalcinsoy.com/blog/claude-code-oyun-studyosu/ | donchitos/claude-code-game-studios, epicgames/unreal-engine-skills-for-claude-code-plugin, ahujasid/mcp-for-blender, nvidia/audio2face-3d, ace-music/ace-step-1.5
+- Claude Code ile Oyun Yapmak: 10 Ücretsiz GitHub Reposu | https://dorukyalcinsoy.com/blog/claude-code-oyun-yapma/ | jrouwe/joltphysics, tokisangames/terrain3d, effekseer/effekseer, zylann/godot_voxel, recastnavigation/recastnavigation, rodzill4/material-maker, guillaumeblanc/ozz-animation, zeux/meshoptimizer, auburn/fastnoiselite, raysan5/raylib
+- Claude Code Özel Slash Komutları: Gizli Kod Yok, Gerçek Komut Var | https://dorukyalcinsoy.com/blog/claude-code-ozel-slash-komutlari/ | -
+- Claude Code Prompt Library: Hazır Promptlarla Başla | https://dorukyalcinsoy.com/blog/claude-code-prompt-library/ | -
+- Claude Code ile 12 Reel Efekti: Kopyala-Yapıştır Prompt | https://dorukyalcinsoy.com/blog/claude-code-reel-efektleri/ | -
+- Claude Code Reel Skill'i: Tek Fikirden Hazır Reel | https://dorukyalcinsoy.com/blog/claude-code-reel-skill/ | -
+- Claude Code Nedir? Kurulum, Kullanım ve AI Ajan Rehberi (2026) | https://dorukyalcinsoy.com/blog/claude-code-rehberi/ | anthropics/claude-code
+- Claude Code resmi eklentileri: İlk kurulacak 3 eklenti | https://dorukyalcinsoy.com/blog/claude-code-resmi-eklentileri/ | anthropics/claude-plugins-official
+- Claude Code ile Web Tasarımı ve Animasyon için 12 Araç | https://dorukyalcinsoy.com/blog/claude-code-tasarim-studyosu/ | anthropics/skills, nextlevelbuilder/ui-ux-pro-max-skill, pbakaus/impeccable, vercel-labs/agent-browser, 21st-dev/magic-mcp, greensock/gsap-skills, cloudai-x/threejs-skills, google-labs-code/stitch-skills, meta/astryx, lottiefiles/motion-design-skill, davidhdev/react-bits, magicuidesign/magicui
+- Claude Code token tasarrufu için 4 ücretsiz araç | https://dorukyalcinsoy.com/blog/claude-code-token-tasarrufu/ | graphify-labs/graphify, dietrichgebert/ponytail, nextlevelbuilder/ui-ux-pro-max-skill, rtk-ai/rtk
+- Claude Code ile Trading Botu: Binance Fiyat Takibi | https://dorukyalcinsoy.com/blog/claude-code-trading-botu/ | -
+- Claude Code için 5 ücretsiz araç ve kurulum rehberi | https://dorukyalcinsoy.com/blog/claude-code-ucretsiz-araclar/ | graphify-labs/graphify, obra/superpowers, chromedevtools/chrome-devtools-mcp, cheaper-inference/omniroute, microsoft/markitdown
+- Claude Code limiti dolunca ücretsiz yedek model | https://dorukyalcinsoy.com/blog/claude-code-ucretsiz-yedek-model/ | -
+- Claude Code ile video kurgu için 5 açık kaynak araç | https://dorukyalcinsoy.com/blog/claude-code-video-kurgu-araclari/ | heygen-com/hyperframes, openmontageinc/openmontage, browser-use/video-use, cth9191/animate, nexu-io/openmotion
+- Claude Day Trader Skill ile 10.000 İşlem Simülasyonu | https://dorukyalcinsoy.com/blog/claude-day-trader-skill/ | jakeschincariol/day-trader-skill
+- Claude Filigranı Nedir, Nasıl Kaldırılır? | https://dorukyalcinsoy.com/blog/claude-filigran-kaldirma/ | guillaumemeyer/watermarks-remover
+- Claude finans ajanları: 3 araştırma ajanı kurulumu | https://dorukyalcinsoy.com/blog/claude-finans-ajanlari/ | anthropics/financial-services
+- Claude Gemini MCP ile görsel, YouTube analizi ve ses | https://dorukyalcinsoy.com/blog/claude-gemini-mcp/ | rlabs-inc/gemini-mcp
+- Claude ile staj başvurusu: AutoInternshipClaude | https://dorukyalcinsoy.com/blog/claude-ile-staj-basvurusu/ | pqthangv/autointernshipclaude
+- Replica skill ile Claude’da uygulama klonlama | https://dorukyalcinsoy.com/blog/claude-ile-uygulama-klonlama/ | jakeschincariol/replica-skill
+- Claude ile video kurgu: 7 adımda ilk reel'in | https://dorukyalcinsoy.com/blog/claude-ile-video-kurgu/ | -
+- Claude ile Web Sitesi Yapma: 4 Adımda Tasarım ve Test | https://dorukyalcinsoy.com/blog/claude-ile-web-sitesi-yapma/ | anthropics/skills, pbakaus/impeccable, microsoft/playwright-mcp, leonxlnx/taste-skill, emilkowalski/skills, microsoft/playwright-cli
+- Claude ile Instagram Ajanı: 13 Ücretsiz Skill ve Kurulum | https://dorukyalcinsoy.com/blog/claude-instagram-ajani/ | jakeschincariol/instagram-agent-skill
+- Founder Skill: Claude ile İş Fikrini 100 Alıcıda Test Et | https://dorukyalcinsoy.com/blog/claude-is-fikri-test-etme/ | jakeschincariol/founder-skill
+- Claude ile Kat Planını 3D Ev Turuna Çevirmek | https://dorukyalcinsoy.com/blog/claude-kat-plani-3d-ev-turu/ | -
+- Claude ile Sosyal Medyada Müşteri Bulma: Lead Finder | https://dorukyalcinsoy.com/blog/claude-lead-finder-musteri-bulma/ | maverickmaltin/lead-finder
+- Claude ile Meta Reklam Görseli Üretme (MCP Kurulumu) | https://dorukyalcinsoy.com/blog/claude-meta-reklam-gorseli/ | -
+- Claude Pazarlama Skill'leri: 7 Kitap, 4 Dert | https://dorukyalcinsoy.com/blog/claude-pazarlama-skilleri/ | wondelai/skills
+- Claude Quick write ile dikte nasıl yapılır? | https://dorukyalcinsoy.com/blog/claude-quick-write/ | -
+- Claude ile Reel Dağıtım Sistemi Nasıl Kurulur? | https://dorukyalcinsoy.com/blog/claude-reel-dagitim-sistemi/ | -
+- Claude ile SEO: Kurman Gereken 4 Ücretsiz Eklenti | https://dorukyalcinsoy.com/blog/claude-seo-eklentileri/ | agricidaniel/claude-seo, auriti-labs/geo-optimizer-skill, every-app/open-seo, aminforou/mcp-gsc
+- Claude Code ses efekti ekleme: 3 ücretsiz araç | https://dorukyalcinsoy.com/blog/claude-ses-efekti/ | leonxlnx/earshot, m4bwav/sfxwright
+- Claude Code ile sınırsız animasyonlu reel yapımı | https://dorukyalcinsoy.com/blog/claude-sinirsiz-animasyon-reel/ | -
+- Claude Skill Listesi: Kurman Gereken 13 Ücretsiz Skill | https://dorukyalcinsoy.com/blog/claude-skill-listesi/ | anthropics/skills, coreyhaines31/marketingskills, juliusbrussee/caveman, vercel-labs/agent-browser, mattpocock/skills, browser-use/video-use, vercel-labs/skills, github/awesome-copilot, vercel-labs/agent-skills, kar2phi/video-lens
+- Claude Skill Önerileri: Öne Geçiren 5 Ücretsiz Skill | https://dorukyalcinsoy.com/blog/claude-skill-onerileri/ | ayghri/i-have-adhd, remotion-dev/skills, jakeschincariol/linkedin-agent-skill, wheresryan22/anatomy, jakeschincariol/arena-skill
+- Claude tasarım referansı bulabileceğin 10 site | https://dorukyalcinsoy.com/blog/claude-tasarim-referans-siteleri/ | -
+- Claude Tasarım Skill'leri ve Kurulum Rehberi | https://dorukyalcinsoy.com/blog/claude-tasarim-skilleri/ | anthropics/skills, greensock/gsap-skills, cloudai-x/threejs-skills, emilkowalski/skills, nutlope/hallmark
+- Claude'a Telefon Numarası Ver: Bland ile Kurulum | https://dorukyalcinsoy.com/blog/claude-telefon-numarasi/ | -
+- Claude ile Video Transkripti: watch-video Skill Kurulumu | https://dorukyalcinsoy.com/blog/claude-video-transkript-skill/ | -
+- Claude'a YouTube İzlet: Videodan Kalıcı Skill Üret | https://dorukyalcinsoy.com/blog/claude-youtube-izleme/ | bradautomates/claude-video
+- CLI-Anything: Claude Code'a Yeni Programlar Ekle | https://dorukyalcinsoy.com/blog/cli-anything/ | hkuds/cli-anything, blender/blender
+- DeepTutor nedir? Kurulum ve yapay zeka ile ders çalışma | https://dorukyalcinsoy.com/blog/deeptutor-nedir/ | hkuds/deeptutor
+- Everything Claude Code (ECC) nedir, nasıl kurulur? | https://dorukyalcinsoy.com/blog/everything-claude-code/ | affaan-m/ecc
+- find-skills nedir? Claude için skill bulma ve kurulum | https://dorukyalcinsoy.com/blog/find-skills/ | vercel-labs/skills
+- Freefall nedir? Ücreti, Mac kurulumu ve Skydive farkı | https://dorukyalcinsoy.com/blog/freefall-nedir/ | walidboulanouar/freefall
+- Gemma 4'ü Telefonuna Kur: Google AI Edge Gallery ile İnternetsiz Yapay Zeka (2026) | https://dorukyalcinsoy.com/blog/google-ai-edge-gallery-gemma-4-kurulum/ | google-ai-edge/gallery
+- SpannerCG nedir? Claude Code için kurulum rehberi | https://dorukyalcinsoy.com/blog/google-spannercg-nedir/ | cloudspannerecosystem/spannercg
+- Google Workspace CLI ile Claude Code'a Gmail'i bağla | https://dorukyalcinsoy.com/blog/google-workspace-cli/ | -
+- GPU Unlock nedir? RTX uyumluluğu ve kurulum | https://dorukyalcinsoy.com/blog/gpu-unlock/ | zagitta/gpu-unlock
+- Graphify nedir? Claude Code'a projenin haritası | https://dorukyalcinsoy.com/blog/graphify-nedir/ | graphify-labs/graphify
+- GTA 6 klip nasıl yapılır? Ücretsiz yapay zeka araçları | https://dorukyalcinsoy.com/blog/gta-6-klip-nasil-yapilir/ | colingpt9/clips-studio, colingpt9/grand-theft-auto-6-clips-kitty-plugin, anil-matcha/ai-youtube-shorts-generator
+- Harness 2 nedir? Kurulum ve ilk demo rehberi | https://dorukyalcinsoy.com/blog/harness-2-nedir/ | google-research/harness2
+- img2threejs: Fotoğraftan 3D Model Yapma Rehberi | https://dorukyalcinsoy.com/blog/img2threejs-fotograftan-3d-model/ | img2threejs/img2threejs
+- jcode: Claude Code'dan hızlı açılan kodlama ajanı | https://dorukyalcinsoy.com/blog/jcode-claude-code-alternatifi/ | 1jehuang/jcode
+- Claude Code'la konuşurken verdiğin kararlar neden uçup gidiyor | https://dorukyalcinsoy.com/blog/karar-yakalama-hook/ | -
+- Karpathy Skills nedir? Claude Code için 4 kural | https://dorukyalcinsoy.com/blog/karpathy-skills/ | multica-ai/andrej-karpathy-skills, forrestchang/andrej-karpathy-skills
+- launchpad ile Claude Code projesi nasıl yayınlanır? | https://dorukyalcinsoy.com/blog/launchpad-claude-code/ | -
+- MAGI-2 ile Claude'dan Türkçe video üretme | https://dorukyalcinsoy.com/blog/magi-2-video-modeli/ | sandai-org/vidmuse-skills
+- Magnitude ile Claude Code'da yerel model kullanımı | https://dorukyalcinsoy.com/blog/magnitude-yerel-model/ | magnitudedev/magnitude
+- MeMo Nedir? RAG Yerine Yapay Zekaya Hafıza Modeli | https://dorukyalcinsoy.com/blog/memo-rag-hafiza-modeli/ | arunv3rma/memo
+- Microsoft Freehand nedir? Claude Code'dan farkı ne? | https://dorukyalcinsoy.com/blog/microsoft-freehand-nedir/ | microsoft/freehand
+- NVIDIA NOCA nedir? Mac için adım adım kurulum | https://dorukyalcinsoy.com/blog/nvidia-noca-kurulumu/ | nvidia/noca
+- Obsidian ile İkinci Beyin: Claude İçin 5 GitHub Reposu | https://dorukyalcinsoy.com/blog/obsidian-ikinci-beyin/ | obsidianmd/obsidian-skills, kepano/kepano-obsidian, ar9av/obsidian-wiki, groepl/obsidian-templates, obsidianmd/obsidian-releases
+- OmniBridge: Claude'u AutoCAD, Revit ve Blender'a Bağla | https://dorukyalcinsoy.com/blog/omnibridge-claude-autocad-revit/ | ayoubmep/omnibridge-mcp
+- OpenJarvis Kurulumu: Claude Code ile Kendi Jarvis'in | https://dorukyalcinsoy.com/blog/openjarvis-kurulumu/ | open-jarvis/openjarvis
+- OpenMAIC ile Kod Bilmeden Ders ve Sınav Hazırla | https://dorukyalcinsoy.com/blog/openmaic-yapay-zeka-sinif/ | thu-maic/openmaic
+- İngilizce Mülakat Provası: NVIDIA PersonaPlex Rehberi | https://dorukyalcinsoy.com/blog/personaplex-ingilizce-mulakat/ | nvidia/personaplex
+- Phone Harness ile Claude Code Telefonunu Kullansın | https://dorukyalcinsoy.com/blog/phone-harness-claude-code-telefon/ | phone-harness/phone-harness
+- Ruflo Nedir? Claude Code'a Ajan Ekibi Kurma Rehberi | https://dorukyalcinsoy.com/blog/ruflo-nedir/ | ruvnet/ruflo
+- Rust Anything: Uygulamanı Kod Yazmadan Rust'a Taşı | https://dorukyalcinsoy.com/blog/rust-anything/ | erkamyaman/rust-anything
+- ScrapeGraphAI ile Müşteri Adayı Listesi Oluştur | https://dorukyalcinsoy.com/blog/scrapegraphai-musteri-adayi-bulma/ | scrapegraphai/scrapegraph-ai
+- SkillSpector ile Claude Skill'ini Kurmadan Önce Tara | https://dorukyalcinsoy.com/blog/skillspector-skill-guvenlik-taramasi/ | nvidia/skillspector
+- Stardive: iPhone'u Sesle Kullanan Açık Kaynak Ajan | https://dorukyalcinsoy.com/blog/stardive-iphone-sesli-ajan/ | danielou1208/stardive
+- Tersine Mühendislik ile Ücretli Uygulamayı Kendin Yap | https://dorukyalcinsoy.com/blog/tersine-muhendislik-yapay-zeka/ | morluto/rea
+- Beyin Verisiyle Viral Video Tahmini: TRIBE v2 Ne Yapar? | https://dorukyalcinsoy.com/blog/tribe-v2-viral-video-tahmini/ | facebookresearch/tribev2
+- Twitch canlı yayından otomatik klip alma: GTA 6 | https://dorukyalcinsoy.com/blog/twitch-canli-klip-botu/ | streamlink/streamlink, openai/whisper
+- Ücretsiz Claude Code Eklentileri: GitHub'da Patlayan 5 Araç | https://dorukyalcinsoy.com/blog/ucretsiz-claude-code-eklentileri/ | obra/superpowers, cathrynlavery/diagram-design, hkuds/cli-anything, elementalsouls/claude-bughunter, mjmirza/app-store-compliance
+- Ücretsiz Yapay Zeka Sertifikası: Almaya Değer 4 Kurs | https://dorukyalcinsoy.com/blog/ucretsiz-yapay-zeka-sertifikasi/ | huggingface/agents-course
+- Vibe coding için 4 Claude Code eklentisi | https://dorukyalcinsoy.com/blog/vibe-coding-claude-code-eklentileri/ | graphify-labs/graphify, dietrichgebert/ponytail, addyosmani/agent-skills, cheaper-inference/omniroute
+- Vibe Coding Güvenlik Kontrol Listesi: 27 Madde | https://dorukyalcinsoy.com/blog/vibe-coding-guvenlik-kontrol-listesi/ | -
+- Wi-Fi Hızlandırma: Claude Code ile Yavaşlığın Sebebini Bul | https://dorukyalcinsoy.com/blog/wifi-hizlandirma/ | -
+- Windows'ta Claude Code neden yavaş? fastsh kurulumu | https://dorukyalcinsoy.com/blog/windows-claude-code-yavas/ | qwinkletee/fastsh
+- 2027'de Öğrenmen Gereken 7 Yapay Zeka Becerisi | https://dorukyalcinsoy.com/blog/yapay-zeka-becerileri-2027/ | moh4696/cinematic-skill
+- Claude skill güvenli mi? Zararlı skill nasıl anlaşılır? | https://dorukyalcinsoy.com/blog/zararli-claude-skill/ | -
