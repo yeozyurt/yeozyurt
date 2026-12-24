@@ -6,7 +6,7 @@ argument-hint: "[iş]"
 
 # Araç kataloğu
 
-Önce kurulu skill'lerde çöz. Yetmezse `references/katalog.md` içinde anahtar kelimeyle ara (tamamını okuma), en fazla iki araç öner, gereken hesap/anahtar/donanımı söyle. Kurmadan önce `skill-guvenlik` uygula.
+Önce kurulu skill'lerde çöz. Yetmezse `references/katalog.md` içinde anahtar kelimeyle ara (tamamını okuma), en fazla iki araç öner, gereken hesap/anahtar/donanımı söyle. Kurmadan önce `skill-guvenlik-kontrolu` uygula.
 
 ## Token ve maliyet
 - Bitince `/clear`; işi `devir` ile taşı. `/usage` ile ölç.

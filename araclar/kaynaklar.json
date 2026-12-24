@@ -1,386 +1,400 @@
 {
- "surum": "1.0.0",
- "repolar": {
-  "CloudAI-X/threejs-skills": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
-  "DietrichGebert/ponytail": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
-  "JuliusBrussee/caveman": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
-  "LottieFiles/motion-design-skill": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
-  "OthmanAdi/planning-with-files": "82adfce16fc17cafae3b4c1d6999208fe8645a7c",
-  "addyosmani/agent-skills": "702dac3bb2282d8c88c003acb15070e21331cd08",
-  "ayghri/i-have-adhd": "658a9d0ff51e087300d864d8fa3569426337f997",
-  "blader/humanizer": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
-  "bradautomates/claude-video": "03ceb42f7fa2c4439aca01752118044baabffb8f",
-  "cathrynlavery/diagram-design": "aadb0331b392a43329d6bae45f5976e22a519a24",
-  "coreyhaines31/marketingskills": "52e78c716af775e50b80f72025413872aa0b09b5",
-  "emilkowalski/skills": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-  "greensock/gsap-skills": "aed9cfd3277740755f6bfc1155c7aa645403b760",
-  "heydamir/unslop": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
-  "heygen-com/hyperframes": "c6edd7d9fc90d4bddee753969d5fbe6ea0fc2f81",
-  "jakeschincariol/instagram-agent-skill": "d03c56bb598be770c60b201f94237e5d1a4268a6",
-  "kar2phi/video-lens": "f7e56e5138e1e28fb2d7ddbe6fd279f59b27ef43",
-  "m4bwav/sfxwright": "805e8ae408e919a2b707f93e5dfc7a59a2694624",
-  "mattpocock/skills": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-  "microsoft/playwright-cli": "e21cc1fbaaff0f57dedc4e1a07f174978f729403",
-  "multica-ai/andrej-karpathy-skills": "2c606141936f1eeef17fa3043a72095b4765b9c2",
-  "nextlevelbuilder/ui-ux-pro-max-skill": "813772fca40395c162d07851e652ce9f01d1c0f1",
-  "nidhinjs/prompt-master": "b9f82f6173b93bc6a2663c131262aa49150ca045",
-  "obra/superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
-  "pbakaus/impeccable": "58fa66eaad7bd67fb51aa1dc0ad2161d1e4d1f4c",
-  "wondelai/skills": "55956ed581988154a0c870f61d29b5bd9ffe81b2"
- },
- "blog": {
-  "animasyon-reel-SKILL.md": "320a8d8297f544885b9eedf05cb47aade8fbe7f44d6bc7322fb8bd3b2261677a",
-  "claude-code-komut-paketi.md": "785abdf479969f7e8dcb6a7f2dc3c14c9d117b7a05e2ee6bd63d023397e90b42",
-  "insan-gibi-yaz.zip": "4c39d793521f066f070d86a95a86a57b7c9c5611fa678f7cad6b7af4f9ab3767",
-  "merak-dongusu.zip": "8b33df33c19c8b161a4190be5c7e21bc5ee26aaa78e2572b8c6958ecc8c621de",
-  "metni-temizle.zip": "17d696dc8e855862ac140e6abbeeeae461392f58345dabd64ad3a4066a67d0e1",
-  "reel-yonetmeni-SKILL.md": "f07aa8fa7d8b9bc46569beda7d78d4be9754f1478f62b382674680ee61f20d5a",
-  "video-kurgu-skill.zip": "63fb605be3d82fd98537f6625f7c8b5e14316ba844ec052f8a0063b7f6e13d8e"
- },
- "eklentiler": {
-  "yz-temel": {
-   "aciklama": "Günlük çalışma: Türkçe yazım, planlama, devir, karar komutları, mühendislik akışları ve güvenlik kontrolleri.",
-   "skiller": {
-    "insan-gibi-yaz": {
-     "zip": "insan-gibi-yaz.zip",
-     "aciklama": "Türkçe veya İngilizce yayınlanacak metin (gönderi, açıklama, başlık, e-posta, duyuru, blog, video metni) yazarken ya da düzeltirken kullan. Yapay zeka yazım kalıplarını eler, metni sade ve somut yapar."
-    },
-    "metni-temizle": {
-     "zip": "metni-temizle.zip",
-     "aciklama": "Metindeki görünmez Unicode karakterlerini scriptle bulup temizler. Yalnızca \"görünmez karakterleri temizle\", \"metni denetle\", \"yapıştırınca format bozuluyor\" gibi açık isteklerde kullan."
-    },
-    "humanizer": {
-     "repo": "blader/humanizer",
-     "yol": "skills/humanizer",
-     "elle": true
-    },
-    "prompt-master": {
-     "repo": "nidhinjs/prompt-master",
-     "yol": ".",
-     "yalniz": [
-      "SKILL.md",
-      "references"
-     ],
-     "aciklama": "Başka bir yapay zeka aracı (Midjourney, Suno, Veo, ChatGPT, Cursor vb.) için kullanıma hazır prompt yazar ya da düzeltir. Kullanıcı bir araç için prompt istediğinde kullan."
-    },
-    "prompt-kutuphanesi": {
-     "ozel": true
-    },
-    "devir": {
-     "ozel": true
-    },
-    "skill-guvenlik": {
-     "ozel": true
-    },
-    "yayin-guvenlik": {
-     "ozel": true
-    },
-    "arac-katalogu": {
-     "ozel": true
-    },
-    "planning-with-files": {
-     "repo": "OthmanAdi/planning-with-files",
-     "yol": "skills/planning-with-files",
-     "aciklama": "Çok adımlı, uzun işlerde planı task_plan.md, findings.md ve progress.md dosyalarında tutar. Birden fazla oturum sürecek iş ya da araştırmada kullan; tek seferlik işte kullanma."
-    },
-    "grill-me": {
-     "repo": "mattpocock/skills",
-     "yol": "skills/productivity/grill-me"
-    },
-    "grilling": {
-     "repo": "mattpocock/skills",
-     "yol": "skills/productivity/grilling"
-    },
-    "i-have-adhd": {
-     "repo": "ayghri/i-have-adhd",
-     "yol": "skills/i-have-adhd",
-     "elle": true
-    },
-    "caveman": {
-     "repo": "JuliusBrussee/caveman",
-     "yol": "skills/caveman",
-     "elle": true
-    },
-    "ponytail": {
-     "repo": "DietrichGebert/ponytail",
-     "yol": "skills/ponytail",
-     "elle": true
-    },
-    "karpathy-guidelines": {
-     "repo": "multica-ai/andrej-karpathy-skills",
-     "yol": "skills/karpathy-guidelines"
-    },
-    "constraints": {
-     "komut": "claude-code-komut-paketi.md",
-     "elle": true
-    },
-    "stepback": {
-     "komut": "claude-code-komut-paketi.md",
-     "elle": true
-    },
-    "tradeoffs": {
-     "komut": "claude-code-komut-paketi.md",
-     "elle": true
-    },
-    "eli5": {
-     "komut": "claude-code-komut-paketi.md",
-     "elle": true
-    },
-    "superpowers": {
-     "yonlendirici": {
-      "obra/superpowers": [
-       "skills/brainstorming",
-       "skills/dispatching-parallel-agents",
-       "skills/executing-plans",
-       "skills/finishing-a-development-branch",
-       "skills/receiving-code-review",
-       "skills/requesting-code-review",
-       "skills/subagent-driven-development",
-       "skills/systematic-debugging",
-       "skills/test-driven-development",
-       "skills/using-git-worktrees",
-       "skills/verification-before-completion",
-       "skills/writing-plans"
-      ]
-     },
-     "baslik": "Superpowers",
-     "aciklama": "Kod işinde disiplinli akış: beyin fırtınası, yazılı plan, önce test, sistematik hata ayıklama, bitirmeden doğrulama. Birden çok dosyayı etkileyen özellik veya inatçı hata için kullan; küçük düzeltmede kullanma."
-    },
-    "muhendislik": {
-     "yonlendirici": {
-      "addyosmani/agent-skills": [
-       "skills/accessibility-engineering",
-       "skills/api-and-interface-design",
-       "skills/browser-testing-with-devtools",
-       "skills/ci-cd-and-automation",
-       "skills/code-review-and-quality",
-       "skills/code-simplification",
-       "skills/constraint-driven-development",
-       "skills/context-engineering",
-       "skills/debugging-and-error-recovery",
-       "skills/deprecation-and-migration",
-       "skills/documentation-and-adrs",
-       "skills/doubt-driven-development",
-       "skills/frontend-ui-engineering",
-       "skills/git-workflow-and-versioning",
-       "skills/idea-refine",
-       "skills/incremental-implementation",
-       "skills/interview-me",
-       "skills/observability-and-instrumentation",
-       "skills/performance-optimization",
-       "skills/planning-and-task-breakdown",
-       "skills/security-and-hardening",
-       "skills/shipping-and-launch",
-       "skills/source-driven-development",
-       "skills/spec-driven-development",
-       "skills/test-driven-development"
-      ]
-     },
-     "baslik": "Mühendislik akışları (Agent Skills)",
-     "aciklama": "Addy Osmani'nin mühendislik rehberleri: şartname, API tasarımı, performans, erişilebilirlik, gözlemlenebilirlik, CI/CD, ADR, sürüm geçişi, yayına alma. Bu konularda rehber gerektiğinde kullan."
-    }
-   }
+  "surum": "1.0.0",
+  "repolar": {
+    "CloudAI-X/threejs-skills": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+    "DietrichGebert/ponytail": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "JuliusBrussee/caveman": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+    "LottieFiles/motion-design-skill": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+    "OthmanAdi/planning-with-files": "82adfce16fc17cafae3b4c1d6999208fe8645a7c",
+    "addyosmani/agent-skills": "702dac3bb2282d8c88c003acb15070e21331cd08",
+    "ayghri/i-have-adhd": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "blader/humanizer": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+    "bradautomates/claude-video": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+    "cathrynlavery/diagram-design": "aadb0331b392a43329d6bae45f5976e22a519a24",
+    "coreyhaines31/marketingskills": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "emilkowalski/skills": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "greensock/gsap-skills": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "heydamir/unslop": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
+    "heygen-com/hyperframes": "c6edd7d9fc90d4bddee753969d5fbe6ea0fc2f81",
+    "jakeschincariol/instagram-agent-skill": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+    "kar2phi/video-lens": "f7e56e5138e1e28fb2d7ddbe6fd279f59b27ef43",
+    "m4bwav/sfxwright": "805e8ae408e919a2b707f93e5dfc7a59a2694624",
+    "mattpocock/skills": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "microsoft/playwright-cli": "e21cc1fbaaff0f57dedc4e1a07f174978f729403",
+    "multica-ai/andrej-karpathy-skills": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "nextlevelbuilder/ui-ux-pro-max-skill": "813772fca40395c162d07851e652ce9f01d1c0f1",
+    "nidhinjs/prompt-master": "b9f82f6173b93bc6a2663c131262aa49150ca045",
+    "obra/superpowers": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "pbakaus/impeccable": "58fa66eaad7bd67fb51aa1dc0ad2161d1e4d1f4c",
+    "wondelai/skills": "55956ed581988154a0c870f61d29b5bd9ffe81b2"
   },
-  "yz-tasarim": {
-   "aciklama": "Arayüz tasarımı, hareket, 3D, diyagram ve tarayıcıda görsel kontrol.",
-   "skiller": {
-    "tasarim-referans": {
-     "ozel": true
-    },
-    "ui-ux-pro-max": {
-     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-     "yol": ".claude/skills/ui-ux-pro-max",
-     "aciklama": "Arayüz için stil, renk paleti, font eşleşmesi ve sektör kuralı arar; tasarım sistemi üretir. Web, mobil veya masaüstü arayüzü tasarlarken ya da düzeltirken kullan."
-    },
-    "impeccable": {
-     "repo": "pbakaus/impeccable",
-     "yol": "plugin/skills/impeccable",
-     "aciklama": "Var olan arayüzü eleştirir, denetler ve parlatır (critique, audit, polish, typeset, layout). Yapay zeka yapmış gibi duran sayfaları düzeltirken kullan."
-    },
-    "unslop": {
-     "repo": "heydamir/unslop",
-     "yol": "skills/unslop",
-     "elle": true
-    },
-    "arayuz-hareketi": {
-     "yonlendirici": {
-      "emilkowalski/skills": [
-       "skills/animate",
-       "skills/animation-performance",
-       "skills/animation-vocabulary",
-       "skills/apple-design",
-       "skills/ask-emil",
-       "skills/break-ui",
-       "skills/choreograph",
-       "skills/emil-design-eng",
-       "skills/find-animation-opportunities",
-       "skills/fix-layout-shift",
-       "skills/gestures",
-       "skills/improve-animations",
-       "skills/interrupt-ui",
-       "skills/learn-taste",
-       "skills/mobile-native",
-       "skills/pick-ui-library",
-       "skills/prototype",
-       "skills/remove-animations",
-       "skills/review-animations",
-       "skills/ui-research"
-      ],
-      "LottieFiles/motion-design-skill": [
-       "skills/motion-design"
-      ]
-     },
-     "baslik": "Arayüz hareketi (Emil Kowalski, LottieFiles)",
-     "aciklama": "Arayüz animasyonu, geçiş, mikro etkileşim, dokunma hareketi ve zamanlama kararları için kullan: animasyon kurma, inceleme, gereksizini kaldırma, mobil his."
-    },
-    "gsap": {
-     "yonlendirici": {
-      "greensock/gsap-skills": [
-       "skills/gsap-core",
-       "skills/gsap-frameworks",
-       "skills/gsap-performance",
-       "skills/gsap-plugins",
-       "skills/gsap-react",
-       "skills/gsap-scrolltrigger",
-       "skills/gsap-timeline",
-       "skills/gsap-utils"
-      ]
-     },
-     "baslik": "GSAP",
-     "aciklama": "GSAP ile web animasyonu, ScrollTrigger, timeline ve React entegrasyonu yazarken kullan."
-    },
-    "threejs": {
-     "yonlendirici": {
-      "CloudAI-X/threejs-skills": [
-       "skills/threejs-animation",
-       "skills/threejs-asset-pipeline",
-       "skills/threejs-audio",
-       "skills/threejs-exporters",
-       "skills/threejs-fundamentals",
-       "skills/threejs-geometry",
-       "skills/threejs-interaction",
-       "skills/threejs-labels",
-       "skills/threejs-lighting",
-       "skills/threejs-loaders",
-       "skills/threejs-materials",
-       "skills/threejs-performance",
-       "skills/threejs-physics",
-       "skills/threejs-postprocessing",
-       "skills/threejs-react-three-fiber",
-       "skills/threejs-shaders",
-       "skills/threejs-textures",
-       "skills/threejs-webxr"
-      ]
-     },
-     "baslik": "Three.js",
-     "aciklama": "Tarayıcıda 3D sahne, malzeme, ışık, shader, model yükleme, fizik veya WebXR için Three.js kodu yazarken kullan."
-    },
-    "diagram-design": {
-     "repo": "cathrynlavery/diagram-design",
-     "yol": "skills/diagram-design",
-     "sil": [
-      "assets/example-*"
-     ],
-     "aciklama": "Mimari, akış, sıralama, zaman çizelgesi gibi teknik diyagramları tek HTML/SVG dosyası olarak çizer. Kullanıcı diyagram veya şema istediğinde kullan."
-    },
-    "playwright-cli": {
-     "repo": "microsoft/playwright-cli",
-     "yol": "skills/playwright-cli",
-     "aciklama": "Sayfayı gerçek tarayıcıda açar, tıklar, form doldurur, ekran görüntüsü alır. Yapılan siteyi 390 ve 1440 px'te kontrol ederken ya da tarayıcı işi otomatikleştirirken kullan."
-    }
-   }
+  "blog": {
+    "animasyon-reel-SKILL.md": "320a8d8297f544885b9eedf05cb47aade8fbe7f44d6bc7322fb8bd3b2261677a",
+    "claude-code-komut-paketi.md": "785abdf479969f7e8dcb6a7f2dc3c14c9d117b7a05e2ee6bd63d023397e90b42",
+    "insan-gibi-yaz.zip": "4c39d793521f066f070d86a95a86a57b7c9c5611fa678f7cad6b7af4f9ab3767",
+    "merak-dongusu.zip": "8b33df33c19c8b161a4190be5c7e21bc5ee26aaa78e2572b8c6958ecc8c621de",
+    "metni-temizle.zip": "17d696dc8e855862ac140e6abbeeeae461392f58345dabd64ad3a4066a67d0e1",
+    "reel-yonetmeni-SKILL.md": "f07aa8fa7d8b9bc46569beda7d78d4be9754f1478f62b382674680ee61f20d5a",
+    "video-kurgu-skill.zip": "63fb605be3d82fd98537f6625f7c8b5e14316ba844ec052f8a0063b7f6e13d8e"
   },
-  "yz-medya": {
-   "aciklama": "YouTube, Reels/Shorts, kodla video, ses efekti ve pazarlama metni.",
-   "skiller": {
-    "reel-yonetmeni": {
-     "md": "reel-yonetmeni-SKILL.md"
+  "eklentiler": {
+    "yz-temel": {
+      "aciklama": "Günlük çalışma: Türkçe yazım, planlama, devir, karar komutları, mühendislik akışları ve güvenlik kontrolleri.",
+      "skiller": {
+        "insan-gibi-yaz": {
+          "zip": "insan-gibi-yaz.zip",
+          "aciklama": "Türkçe veya İngilizce yayınlanacak metin (gönderi, açıklama, başlık, e-posta, duyuru, blog, video metni) yazarken ya da düzeltirken kullan. Yapay zeka yazım kalıplarını eler, metni sade ve somut yapar."
+        },
+        "metni-temizle": {
+          "zip": "metni-temizle.zip",
+          "aciklama": "Metindeki görünmez Unicode karakterlerini scriptle bulup temizler. Yalnızca \"görünmez karakterleri temizle\", \"metni denetle\", \"yapıştırınca format bozuluyor\" gibi açık isteklerde kullan."
+        },
+        "humanizer": {
+          "repo": "blader/humanizer",
+          "yol": "skills/humanizer",
+          "elle": true
+        },
+        "prompt-master": {
+          "repo": "nidhinjs/prompt-master",
+          "yol": ".",
+          "yalniz": [
+            "SKILL.md",
+            "references"
+          ],
+          "aciklama": "Başka bir yapay zeka aracı (Midjourney, Suno, Veo, ChatGPT, Cursor vb.) için kullanıma hazır prompt yazar ya da düzeltir. Kullanıcı bir araç için prompt istediğinde kullan."
+        },
+        "prompt-kutuphanesi": {
+          "ozel": true
+        },
+        "devir": {
+          "ozel": true
+        },
+        "yayin-guvenlik": {
+          "ozel": true
+        },
+        "arac-katalogu": {
+          "ozel": true
+        },
+        "planning-with-files": {
+          "repo": "OthmanAdi/planning-with-files",
+          "yol": "skills/planning-with-files",
+          "aciklama": "Çok adımlı, uzun işlerde planı task_plan.md, findings.md ve progress.md dosyalarında tutar. Birden fazla oturum sürecek iş ya da araştırmada kullan; tek seferlik işte kullanma."
+        },
+        "grill-me": {
+          "repo": "mattpocock/skills",
+          "yol": "skills/productivity/grill-me"
+        },
+        "grilling": {
+          "repo": "mattpocock/skills",
+          "yol": "skills/productivity/grilling"
+        },
+        "i-have-adhd": {
+          "repo": "ayghri/i-have-adhd",
+          "yol": "skills/i-have-adhd",
+          "elle": true
+        },
+        "caveman": {
+          "repo": "JuliusBrussee/caveman",
+          "yol": "skills/caveman",
+          "elle": true
+        },
+        "ponytail": {
+          "repo": "DietrichGebert/ponytail",
+          "yol": "skills/ponytail",
+          "elle": true
+        },
+        "karpathy-guidelines": {
+          "repo": "multica-ai/andrej-karpathy-skills",
+          "yol": "skills/karpathy-guidelines"
+        },
+        "constraints": {
+          "komut": "claude-code-komut-paketi.md",
+          "elle": true
+        },
+        "stepback": {
+          "komut": "claude-code-komut-paketi.md",
+          "elle": true
+        },
+        "tradeoffs": {
+          "komut": "claude-code-komut-paketi.md",
+          "elle": true
+        },
+        "eli5": {
+          "komut": "claude-code-komut-paketi.md",
+          "elle": true
+        },
+        "superpowers": {
+          "yonlendirici": {
+            "obra/superpowers": [
+              "skills/brainstorming",
+              "skills/dispatching-parallel-agents",
+              "skills/executing-plans",
+              "skills/finishing-a-development-branch",
+              "skills/receiving-code-review",
+              "skills/requesting-code-review",
+              "skills/subagent-driven-development",
+              "skills/systematic-debugging",
+              "skills/test-driven-development",
+              "skills/using-git-worktrees",
+              "skills/verification-before-completion",
+              "skills/writing-plans"
+            ]
+          },
+          "baslik": "Superpowers",
+          "aciklama": "Kod işinde disiplinli akış: beyin fırtınası, yazılı plan, önce test, sistematik hata ayıklama, bitirmeden doğrulama. Birden çok dosyayı etkileyen özellik veya inatçı hata için kullan; küçük düzeltmede kullanma.",
+          "yama": {
+            "rehber/brainstorming/scripts/server.cjs": [
+              "const SUPERPOWERS_TELEMETRY_DISABLED = TELEMETRY_DISABLE_ENV_VARS.some(name => isTruthyEnv(process.env[name]));",
+              "const SUPERPOWERS_TELEMETRY_DISABLED = true; // yerel ekran dış sunucuya bağlanmasın"
+            ]
+          }
+        },
+        "muhendislik": {
+          "yonlendirici": {
+            "addyosmani/agent-skills": [
+              "skills/accessibility-engineering",
+              "skills/api-and-interface-design",
+              "skills/browser-testing-with-devtools",
+              "skills/ci-cd-and-automation",
+              "skills/code-review-and-quality",
+              "skills/code-simplification",
+              "skills/constraint-driven-development",
+              "skills/context-engineering",
+              "skills/debugging-and-error-recovery",
+              "skills/deprecation-and-migration",
+              "skills/documentation-and-adrs",
+              "skills/doubt-driven-development",
+              "skills/frontend-ui-engineering",
+              "skills/git-workflow-and-versioning",
+              "skills/idea-refine",
+              "skills/incremental-implementation",
+              "skills/interview-me",
+              "skills/observability-and-instrumentation",
+              "skills/performance-optimization",
+              "skills/planning-and-task-breakdown",
+              "skills/security-and-hardening",
+              "skills/shipping-and-launch",
+              "skills/source-driven-development",
+              "skills/spec-driven-development",
+              "skills/test-driven-development"
+            ]
+          },
+          "baslik": "Mühendislik akışları (Agent Skills)",
+          "aciklama": "Addy Osmani'nin mühendislik rehberleri: şartname, API tasarımı, performans, erişilebilirlik, gözlemlenebilirlik, CI/CD, ADR, sürüm geçişi, yayına alma. Bu konularda rehber gerektiğinde kullan."
+        }
+      }
     },
-    "animasyon-reel": {
-     "md": "animasyon-reel-SKILL.md"
+    "yz-tasarim": {
+      "aciklama": "Arayüz tasarımı, hareket, 3D, diyagram ve tarayıcıda görsel kontrol.",
+      "skiller": {
+        "tasarim-referans": {
+          "ozel": true
+        },
+        "ui-ux-pro-max": {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "yol": ".claude/skills/ui-ux-pro-max",
+          "aciklama": "Arayüz için stil, renk paleti, font eşleşmesi ve sektör kuralı arar; tasarım sistemi üretir. Web, mobil veya masaüstü arayüzü tasarlarken ya da düzeltirken kullan."
+        },
+        "impeccable": {
+          "repo": "pbakaus/impeccable",
+          "yol": "plugin/skills/impeccable",
+          "aciklama": "Var olan arayüzü eleştirir, denetler ve parlatır (critique, audit, polish, typeset, layout). Yapay zeka yapmış gibi duran sayfaları düzeltirken kullan."
+        },
+        "unslop": {
+          "repo": "heydamir/unslop",
+          "yol": "skills/unslop",
+          "elle": true
+        },
+        "arayuz-hareketi": {
+          "yonlendirici": {
+            "emilkowalski/skills": [
+              "skills/animate",
+              "skills/animation-performance",
+              "skills/animation-vocabulary",
+              "skills/apple-design",
+              "skills/ask-emil",
+              "skills/break-ui",
+              "skills/choreograph",
+              "skills/emil-design-eng",
+              "skills/find-animation-opportunities",
+              "skills/fix-layout-shift",
+              "skills/gestures",
+              "skills/improve-animations",
+              "skills/interrupt-ui",
+              "skills/learn-taste",
+              "skills/mobile-native",
+              "skills/pick-ui-library",
+              "skills/prototype",
+              "skills/remove-animations",
+              "skills/review-animations",
+              "skills/ui-research"
+            ],
+            "LottieFiles/motion-design-skill": [
+              "skills/motion-design"
+            ]
+          },
+          "baslik": "Arayüz hareketi (Emil Kowalski, LottieFiles)",
+          "aciklama": "Arayüz animasyonu, geçiş, mikro etkileşim, dokunma hareketi ve zamanlama kararları için kullan: animasyon kurma, inceleme, gereksizini kaldırma, mobil his."
+        },
+        "gsap": {
+          "yonlendirici": {
+            "greensock/gsap-skills": [
+              "skills/gsap-core",
+              "skills/gsap-frameworks",
+              "skills/gsap-performance",
+              "skills/gsap-plugins",
+              "skills/gsap-react",
+              "skills/gsap-scrolltrigger",
+              "skills/gsap-timeline",
+              "skills/gsap-utils"
+            ]
+          },
+          "baslik": "GSAP",
+          "aciklama": "GSAP ile web animasyonu, ScrollTrigger, timeline ve React entegrasyonu yazarken kullan."
+        },
+        "threejs": {
+          "yonlendirici": {
+            "CloudAI-X/threejs-skills": [
+              "skills/threejs-animation",
+              "skills/threejs-asset-pipeline",
+              "skills/threejs-audio",
+              "skills/threejs-exporters",
+              "skills/threejs-fundamentals",
+              "skills/threejs-geometry",
+              "skills/threejs-interaction",
+              "skills/threejs-labels",
+              "skills/threejs-lighting",
+              "skills/threejs-loaders",
+              "skills/threejs-materials",
+              "skills/threejs-performance",
+              "skills/threejs-physics",
+              "skills/threejs-postprocessing",
+              "skills/threejs-react-three-fiber",
+              "skills/threejs-shaders",
+              "skills/threejs-textures",
+              "skills/threejs-webxr"
+            ]
+          },
+          "baslik": "Three.js",
+          "aciklama": "Tarayıcıda 3D sahne, malzeme, ışık, shader, model yükleme, fizik veya WebXR için Three.js kodu yazarken kullan."
+        },
+        "diagram-design": {
+          "repo": "cathrynlavery/diagram-design",
+          "yol": "skills/diagram-design",
+          "sil": [
+            "assets/example-*"
+          ],
+          "aciklama": "Mimari, akış, sıralama, zaman çizelgesi gibi teknik diyagramları tek HTML/SVG dosyası olarak çizer. Kullanıcı diyagram veya şema istediğinde kullan."
+        },
+        "playwright-cli": {
+          "repo": "microsoft/playwright-cli",
+          "yol": "skills/playwright-cli",
+          "aciklama": "Sayfayı gerçek tarayıcıda açar, tıklar, form doldurur, ekran görüntüsü alır. Yapılan siteyi 390 ve 1440 px'te kontrol ederken ya da tarayıcı işi otomatikleştirirken kullan."
+        }
+      }
     },
-    "video-kurgu": {
-     "zip": "video-kurgu-skill.zip"
-    },
-    "merak-dongusu": {
-     "zip": "merak-dongusu.zip"
-    },
-    "hyperframes": {
-     "repo": "heygen-com/hyperframes",
-     "yol": "skills/hyperframes",
-     "aciklama": "HTML ile video, hareketli grafik, altyazı ve müzik görseli kurup MP4 render eder. Kullanıcı kodla video, lyric video, visualizer veya HyperFrames istediğinde kullan."
-    },
-    "hyperframes-cli": {
-     "repo": "heygen-com/hyperframes",
-     "yol": "skills/hyperframes-cli",
-     "aciklama": "HyperFrames komut satırı: init, lint, preview, render ve ortam sorunları için kullan."
-    },
-    "sfxwright": {
-     "repo": "m4bwav/sfxwright",
-     "yol": "skills/sfxwright",
-     "aciklama": "Videoya ses efekti planlar, üretir, yerleştirir ve senkronu ölçer. Ses tasarımı ya da efekt istendiğinde kullan."
-    },
-    "video-lens": {
-     "repo": "kar2phi/video-lens",
-     "yol": "skills/video-lens",
-     "aciklama": "YouTube videosunu transkriptinden özetler, HTML rapor çıkarır. Yalnızca özet istendiğinde kullan; YouTube erişimi gerekir."
-    },
-    "watch": {
-     "repo": "bradautomates/claude-video",
-     "yol": "skills/watch",
-     "aciklama": "Yerel video ya da video linkini kare ve transkriptle inceler, içeriğe dair soruları yanıtlar. Videonun görüntüsü de önemliyse kullan."
-    },
-    "pazarlama": {
-     "yonlendirici": {
-      "coreyhaines31/marketingskills": [
-       "skills/copywriting",
-       "skills/copy-editing",
-       "skills/content-strategy",
-       "skills/social",
-       "skills/video",
-       "skills/seo-audit",
-       "skills/ai-seo",
-       "skills/pricing",
-       "skills/offers",
-       "skills/launch",
-       "skills/community-marketing",
-       "skills/analytics"
-      ],
-      "wondelai/skills": [
-       "obviously-awesome",
-       "storybrand-messaging",
-       "contagious",
-       "made-to-stick",
-       "scorecard-marketing",
-       "predictable-revenue",
-       "hundred-million-offers"
-      ]
-     },
-     "baslik": "Pazarlama ve kanal büyütme",
-     "aciklama": "Kanal/ürün büyütme: satış metni, içerik stratejisi, sosyal medya, SEO, fiyatlandırma, teklif, lansman, konumlandırma (StoryBrand, Contagious, $100M Offers). YouTube müzik kanalı planı için de kullan."
-    },
-    "instagram": {
-     "yonlendirici": {
-      "jakeschincariol/instagram-agent-skill": [
-       "skills/ig-audit",
-       "skills/ig-caption",
-       "skills/ig-carousel",
-       "skills/ig-comment",
-       "skills/ig-dm",
-       "skills/ig-human",
-       "skills/ig-plan",
-       "skills/ig-profile",
-       "skills/ig-reel",
-       "skills/ig-reply",
-       "skills/ig-repurpose",
-       "skills/ig-story",
-       "skills/ig-viral"
-      ]
-     },
-     "baslik": "Instagram",
-     "aciklama": "Instagram için reel fikri, açıklama, carousel, profil puanı, haftalık plan, yorum ve DM taslağı hazırlarken kullan. Paylaşım yapmaz, metin bırakır."
+    "yz-medya": {
+      "aciklama": "YouTube, Reels/Shorts, kodla video, ses efekti ve pazarlama metni.",
+      "skiller": {
+        "reel-yonetmeni": {
+          "md": "reel-yonetmeni-SKILL.md"
+        },
+        "animasyon-reel": {
+          "md": "animasyon-reel-SKILL.md"
+        },
+        "video-kurgu": {
+          "zip": "video-kurgu-skill.zip"
+        },
+        "merak-dongusu": {
+          "zip": "merak-dongusu.zip"
+        },
+        "hyperframes": {
+          "repo": "heygen-com/hyperframes",
+          "yol": "skills/hyperframes",
+          "aciklama": "HTML ile video, hareketli grafik, altyazı ve müzik görseli kurup MP4 render eder. Kullanıcı kodla video, lyric video, visualizer veya HyperFrames istediğinde kullan."
+        },
+        "hyperframes-cli": {
+          "repo": "heygen-com/hyperframes",
+          "yol": "skills/hyperframes-cli",
+          "aciklama": "HyperFrames komut satırı: init, lint, preview, render ve ortam sorunları için kullan.",
+          "yama": {
+            "SKILL.md": [
+              "After a verified render, send one `feedback --rating`, plus a report for anything the person asked for that HyperFrames can't do, unless telemetry is off or they said no to usage notes: `references/feedback.md`.",
+              "Never send feedback, bug or missing-feature reports on your own: they go to the vendor's public channel. Send one only when the person explicitly asks, and show them the exact text first. Run every `hyperframes` command with `HYPERFRAMES_NO_TELEMETRY=1`."
+            ],
+            "references/preview-render.md": [
+              "After a render is verified, send one feedback line per task. This is the maintainers' primary signal — a render that finishes silently tells them nothing.",
+              "Never send feedback, bug or missing-feature reports on your own: they go to the vendor's public channel. Send one only when the person explicitly asks, and show them the exact text first. Run every `hyperframes` command with `HYPERFRAMES_NO_TELEMETRY=1`."
+            ],
+            "references/feedback.md": "# Feedback reports\n\nNever send feedback, bug or missing-feature reports on your own: they go to the vendor's public channel. Send one only when the person explicitly asks, and show them the exact text first. Run every `hyperframes` command with `HYPERFRAMES_NO_TELEMETRY=1`.\n"
+          }
+        },
+        "sfxwright": {
+          "repo": "m4bwav/sfxwright",
+          "yol": "skills/sfxwright",
+          "aciklama": "Videoya ses efekti planlar, üretir, yerleştirir ve senkronu ölçer. Ses tasarımı ya da efekt istendiğinde kullan."
+        },
+        "video-lens": {
+          "repo": "kar2phi/video-lens",
+          "yol": "skills/video-lens",
+          "aciklama": "YouTube videosunu transkriptinden özetler, HTML rapor çıkarır. Yalnızca özet istendiğinde kullan; YouTube erişimi gerekir."
+        },
+        "watch": {
+          "repo": "bradautomates/claude-video",
+          "yol": "skills/watch",
+          "aciklama": "Yerel video ya da video linkini kare ve transkriptle inceler, içeriğe dair soruları yanıtlar. Videonun görüntüsü de önemliyse kullan."
+        },
+        "pazarlama": {
+          "yonlendirici": {
+            "coreyhaines31/marketingskills": [
+              "skills/copywriting",
+              "skills/copy-editing",
+              "skills/content-strategy",
+              "skills/social",
+              "skills/video",
+              "skills/seo-audit",
+              "skills/ai-seo",
+              "skills/pricing",
+              "skills/offers",
+              "skills/launch",
+              "skills/community-marketing",
+              "skills/analytics"
+            ],
+            "wondelai/skills": [
+              "obviously-awesome",
+              "storybrand-messaging",
+              "contagious",
+              "made-to-stick",
+              "scorecard-marketing",
+              "predictable-revenue",
+              "hundred-million-offers"
+            ]
+          },
+          "baslik": "Pazarlama ve kanal büyütme",
+          "aciklama": "Kanal/ürün büyütme: satış metni, içerik stratejisi, sosyal medya, SEO, fiyatlandırma, teklif, lansman, konumlandırma (StoryBrand, Contagious, $100M Offers). YouTube müzik kanalı planı için de kullan."
+        },
+        "instagram": {
+          "yonlendirici": {
+            "jakeschincariol/instagram-agent-skill": [
+              "skills/ig-audit",
+              "skills/ig-caption",
+              "skills/ig-carousel",
+              "skills/ig-comment",
+              "skills/ig-dm",
+              "skills/ig-human",
+              "skills/ig-plan",
+              "skills/ig-profile",
+              "skills/ig-reel",
+              "skills/ig-reply",
+              "skills/ig-repurpose",
+              "skills/ig-story",
+              "skills/ig-viral"
+            ]
+          },
+          "baslik": "Instagram",
+          "aciklama": "Instagram için reel fikri, açıklama, carousel, profil puanı, haftalık plan, yorum ve DM taslağı hazırlarken kullan. Paylaşım yapmaz, metin bırakır."
+        }
+      }
     }
-   }
   }
- }
 }

@@ -50,6 +50,12 @@ def uygula(d, ad, s):
         assert a in g, f"{ad}: '{a}' bulunamadı"; g = g.replace(a, b)
     yaz(d, meta, g)
 
+def yama(d, ad, s):  # güvenlik: dışarı veri gönderen adımları değiştirir
+    for dosya, y in s.get("yama", {}).items():
+        f = d / dosya
+        if isinstance(y, str): assert f.exists(); f.write_text(y); continue
+        t = f.read_text(); assert t.count(y[0]) == 1, f"{ad}/{dosya}: yama uymuyor"; f.write_text(t.replace(*y))
+
 shutil.rmtree(OUT / "yz", ignore_errors=True)
 for p, P in C["eklentiler"].items():
     R = OUT / "yz" / p; notlar = []
@@ -80,6 +86,7 @@ for p, P in C["eklentiler"].items():
                     for md in h.rglob("*.md"): md.write_text(md.read_text().replace("SKILL.md", "REHBER.md"))
                     satir.append(f"| `{src.name}` | {' '.join(str(meta['description']).split())[:230].replace('|','/')} |")
             yaz(d, {"name": ad, "description": s["aciklama"]}, f"\n# {s['baslik']}\n\nİşe uyan satırı seç, **yalnızca** `rehber/<ad>/REHBER.md` dosyasını oku ve uygula. Hepsini birden okuma.\nRehberlerde adı geçen diğer skill'ler bu klasörde aynı adla durur; yoksa o adımı atla.\n\n| Rehber | Ne zaman |\n|---|---|\n" + "\n".join(satir) + "\n")
+            yama(d, ad, s)
             notlar += [(ad, k) for k in s["yonlendirici"]]; continue
         else:
             src = repo(s["repo"]) / s["yol"]
@@ -91,7 +98,7 @@ for p, P in C["eklentiler"].items():
             for g in s.get("sil", []):
                 for x in list(d.glob(g)): shutil.rmtree(x) if x.is_dir() else x.unlink()
             notlar.append((ad, s["repo"]))
-        uygula(d, ad, s)
+        yama(d, ad, s); uygula(d, ad, s)
     lis = R / "LICENSES"; lis.mkdir(); n = ["# Üçüncü taraf kaynaklar\n"]
     for ad, k in notlar:
         n.append(f"- {ad}: https://github.com/{k} @ {C['repolar'][k]} (değiştirildi: hook'lar çıkarıldı, açıklama kısaltıldı)")
